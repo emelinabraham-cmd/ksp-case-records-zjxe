@@ -1,0 +1,6 @@
+{
+  "name": "KSP Case Records",
+  "description": "A sleek, high-fidelity dark-themed police case and FIR management dashboard featuring evidence tracking, real-time status timelines, dynamic person photo/dossier updating, and secure officer portals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
